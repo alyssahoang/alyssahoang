@@ -26,7 +26,7 @@
 
 ### <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Designer.gif" width="45" /> About Me:
 
-- 📊 I'm a **Data & Insights Analyst** with 4+ years in international e-commerce and consulting
+- 📊 I'm a **Data & Insights Analyst** with 5+ years in international e-commerce and consulting
 - 🎓 Fresh MSc graduate in Data Science (University of Warsaw · University of Milan), based in Poland
 - 🔍 I specialise in automated pipelines, BI dashboards and actionable insights on customer behaviour
 - 🧪 Currently experimenting with **AI automation in Power BI**
